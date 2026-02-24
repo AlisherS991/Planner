@@ -1,0 +1,10 @@
+fastapi
+sqlalchemy
+psycopg2-binary
+pydantic
+uvicorn
+python-multipart
+bcrypt
+apscheduler
+python-secrets
+h3
